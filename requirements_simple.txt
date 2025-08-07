@@ -1,0 +1,16 @@
+# Essential packages for the project
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+streamlit
+yfinance
+requests
+beautifulsoup4
+nltk
+vaderSentiment
+textblob
+loguru
+python-dotenv
